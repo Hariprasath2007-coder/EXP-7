@@ -93,16 +93,8 @@ contract AIPoweredNegotiation {
 ```
 
 # Expected Output:
-Buyers submit offers, and the contract auto-negotiates the price.
-<img width="1920" height="1080" alt="Screenshot 2026-11-30 144358" src="https://github.com/user-attachments/assets/f4426077-dbce-4b83-b8d6-f97d12fa1b47" />
+<img width="1536" height="865" alt="image" src="https://github.com/user-attachments/assets/fd10ce0e-4655-422b-a729-e780107c414d" />
 
-
-If the buyer’s offer is fair, the deal is executed.
-<img width="1920" height="1080" alt="Screenshot 2026-11-30 144445" src="https://github.com/user-attachments/assets/40062f43-0e68-448d-951a-60b6127d41fe" />
-
-
-If the offer is too low, the contract suggests a counteroffer.
-<img width="1920" height="1080" alt="Screenshot 2026-11-30 144616" src="https://github.com/user-attachments/assets/46bc5617-e642-4cf6-9f3f-e7e6ea5556b8" />
 
 
 
