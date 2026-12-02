@@ -93,7 +93,8 @@ contract AIPoweredNegotiation {
 ```
 
 # Expected Output:
-<img width="1536" height="865" alt="image" src="https://github.com/user-attachments/assets/fd10ce0e-4655-422b-a729-e780107c414d" />
+<img width="1917" height="1053" alt="image" src="https://github.com/user-attachments/assets/f2442eae-e017-48f1-a306-5562133683bc" />
+<img width="1917" height="1053" alt="image" src="https://github.com/user-attachments/assets/03697e82-b525-42a6-ac8d-30a81e15b876" />
 
 
 
