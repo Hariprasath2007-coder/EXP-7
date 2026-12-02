@@ -4,29 +4,28 @@
 
 # Algorithm:
 ## Step 1: AI-Powered Dynamic Pricing
-Seller lists an item with a minimum price and negotiation range.
+- Seller lists an item with a minimum price and negotiation range.
 
 
-Buyer submits an offer price.
+- Buyer submits an offer price.
 
 
-AI logic (simulated using Solidity algorithms) evaluates the price based on:
+- AI logic (simulated using Solidity algorithms) evaluates the price based on:
 
 
-Market demand (tracked using on-chain transactions).
+- Market demand (tracked using on-chain transactions).
 
 
-Historical transaction data.
+- Historical transaction data.
 
-
-Time-based price fluctuations.
+- Time-based price fluctuations.
 
 
 ## Step 2: Smart Contract Counteroffer
-The contract automatically generates a counteroffer if the buyer’s price is within the negotiation range.
+- The contract automatically generates a counteroffer if the buyer’s price is within the negotiation range.
 
 
-If the buyer accepts, the transaction is executed on-chain.
+- If the buyer accepts, the transaction is executed on-chain.
 
 
 ## Step 3: Settlement and Price Learning
@@ -35,7 +34,7 @@ Every completed transaction updates the price learning algorithm to refine futur
 
 
 # Program:
-```
+```solidity
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -95,12 +94,15 @@ contract AIPoweredNegotiation {
 
 # Expected Output:
 Buyers submit offers, and the contract auto-negotiates the price.
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 144358" src="https://github.com/user-attachments/assets/f4426077-dbce-4b83-b8d6-f97d12fa1b47" />
 
 
 If the buyer’s offer is fair, the deal is executed.
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 144445" src="https://github.com/user-attachments/assets/40062f43-0e68-448d-951a-60b6127d41fe" />
 
 
 If the offer is too low, the contract suggests a counteroffer.
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 144616" src="https://github.com/user-attachments/assets/46bc5617-e642-4cf6-9f3f-e7e6ea5556b8" />
 
 
 
@@ -117,5 +119,5 @@ Can be extended to AI oracles for real-time market data.
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
 # RESULT:
-
+Thus the experiment to create a smart contract that integrates AI logic for automated negotiation in decentralized commerce has been successfully completed and the output is verified.
 
